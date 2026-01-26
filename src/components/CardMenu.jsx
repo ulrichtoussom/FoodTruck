@@ -9,7 +9,6 @@ import CardItem from './CardItem'
 export default function CardMenu(){
 
     const {data, loading} = useData()
-    console.log(data, loading) 
     //const [loading, setLoading] = useState(false)
     
    return(
@@ -20,6 +19,7 @@ export default function CardMenu(){
                 return(
                     <CardItem 
                         key={product.id}
+                        id = {product.id}
                         name={product.name} 
                         price={product.price}
                         description={product.description}

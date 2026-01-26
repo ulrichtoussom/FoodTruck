@@ -5,10 +5,11 @@
 }
 
 .welcome {
-    height: 300px;
+    height: 400px;
     background-color: darkviolet;
     text-align: center;
-    color:white 
+    color:white ;
+    padding-top: 30px;
 }
 .description{
     color: white;

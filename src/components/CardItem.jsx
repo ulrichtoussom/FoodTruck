@@ -1,13 +1,22 @@
 
 import 'bootstrap/dist/css/bootstrap.min.css'
+import AddButton from './AddButton'
+import { createContext } from 'react'
 
 
 
 
 
-export default function CardItem({name,price,description,imageUrl}) {
+export default function CardItem({id,name,price,description,imageUrl}) {
 
 
+    const article = {
+        id,
+        name,
+        price,
+        description,
+        imageUrl
+    }
 
     return (
         <div className="card h-100">
@@ -25,7 +34,7 @@ export default function CardItem({name,price,description,imageUrl}) {
                 <p className="card-text">{description}</p>
                 <div className='mt-auto d-flex justify-content-between align-items-center'>
                     <span className='fw-bold'>{price} €</span>
-                    <a href="#" class="btn btn-primary">Ajouter</a>
+                    <AddButton article = {article} />
 
                 </div>
                 

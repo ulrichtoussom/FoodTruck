@@ -30,7 +30,9 @@
     top: 60px 
 
 }
-
+.menu-item {
+    color:white
+}
 .menu-item a{
 
     text-decoration: none;
@@ -58,5 +60,18 @@
     .card-menu {
         grid-template-columns: repeat(4, 1fr);
     }
+}
+
+.add-button {
+    cursor : pointer ;
+    transition: all 0.2s ;
+
+}
+.add-button:hover {
+    background-color: rgba(53, 53, 231, 0.6) ;
+}
+
+.add-button:active {
+    transform: scale(0.01);
 }
 

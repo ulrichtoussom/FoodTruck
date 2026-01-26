@@ -2,11 +2,14 @@
 
 import  '../styleComponent/Menu.css' 
 import  {Cart}  from 'react-bootstrap-icons'
-
+import { useCart } from '../hook/useCart'
+import { NavLink } from 'react-router-dom'
 
 
 export default function Menu() {
 
+
+    const {cartItems}=  useCart()
 
     return(
 
@@ -17,11 +20,11 @@ export default function Menu() {
                 <div className='container-menu'>
                     <span> Des saveurs uniques, servies avec amour !</span>
                     <ul className='menus'>
-                            <li className='menu-item'><a href="#">Home</a></li>
-                            <li className='menu-item'> <a href="">Menu</a></li>
-                            <li className='menu-item'> <a href="">About us</a></li>
-                            <li className='menu-item'> <a href="">Panier <Cart color='blue' size={30}/></a></li>
-                            
+                            <li className='menu-item'><NavLink to="/">Home</NavLink></li>
+                            <li className='menu-item'> <NavLink to="/menu">Menu</NavLink></li>
+                            <li className='menu-item'> <NavLink to="">About us</NavLink></li>
+                            <li className='menu-item'> <NavLink to="/panier">Panier <Cart color='blue' size={30}/></NavLink>({cartItems.length})</li>
+                        
                     </ul>
                 </div>
                 

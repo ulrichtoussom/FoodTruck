@@ -1,0 +1,9 @@
+
+import { createContext } from "react"
+
+
+export const cartContext =  createContext({
+    cartItems : [] ,
+    addToCart : () => null ,
+    removeToCart : () => null 
+})
